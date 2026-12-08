@@ -4,15 +4,14 @@
 
 Jag utvecklar återanvändbara lösningar för avtals- och projekthantering samt medarbetarservice i Microsoft 365. Här visar jag hur jag kopplar verksamhetsbehov till informationsarkitektur, provisioneringskod och anpassade användargränssnitt.
 
-Portföljen omfattar tre egenutvecklade portalpiloter och ett projekt för gemensam AI-agentstyrning. Arbetet omfattar krav och workshopunderlag, informationsmodellering, utveckling, installation, testning och teknisk dokumentation. Verksamhetsdata är fiktiva och piloterna genomförs i egen miljö.
+Portföljen omfattar tre egenutvecklade portalpiloter. Arbetet omfattar krav och workshopunderlag, informationsmodellering, utveckling, installation, testning och teknisk dokumentation. Verksamhetsdata är fiktiva och piloterna genomförs i egen miljö.
 
-## Fyra projektcase
+## Tre portalcase
 
 | Projekt | Verksamhetsbehov | Lösning |
 |---|---|---|
 | [Avtalsportalen](projekt/avtalsportalen.md) | Hitta rätt avtal och följa upp ansvar och datum | SharePoint-hubb, avdelningsbibliotek, metadata, dokumentmallar, sökning och avtalsöversikt. Arbetsguider planeras. |
 | [Projektportalen](projekt/projektportalen.md) | Samla projektbeställning, samarbete och uppföljning | Projektregister, Teams-ytor, SharePoint, Planner, projektdashboard och portföljstatistik. Arbetsguider planeras. |
-| [AI-agentstyrning i Microsoft 365](projekt/ai-agentstyrning.md) | Ha kontroll över vilka agenter organisationen skapar, vad de får göra och vem som ansvarar | Gemensamma krav för registrering, riskbedömning, godkännande och uppföljning. IT-hjälpen är första pilotcase. |
 | [Medarbetarportalen](projekt/medarbetarservice.md) | Samla interna IT-beställningar och support på en plats | SharePoint och SPFx ger stöd för produktval och beställning. Power Automate kopplar ihop chefsgodkännande, IT:s handläggning och Teams-aviseringar. |
 
 ### Avtalsportalen
