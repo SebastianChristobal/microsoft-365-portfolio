@@ -14,7 +14,7 @@ Medarbetaren väljer en produkt, anger antal och kan lägga till önskat leveran
 
 *Kategorifiltren hjälper medarbetaren att hitta till exempel telefoner, headset eller dockor i produktkatalogen.*
 
-![Beställningsformulär med ett USB-headset valt](../bilder/medarbetarservice/bestallningsformular.png)
+![Beställningsformulär med ett USB-headset valt](../bilder/medarbetarservice/bestall-it-utrustning-headset.png)
 
 *Beställningsformuläret visar vald produkt, artikelnummer och mottagare. Medarbetaren anger antal och kan lägga till önskat leveransdatum och kommentar.*
 
