@@ -10,9 +10,13 @@ Medarbetarportalen är en SharePoint-pilot för interna IT-beställningar och su
 
 Medarbetaren väljer en produkt, anger antal och kan lägga till önskat leveransdatum och kommentar. Beställningen får ett ärendenummer i SharePoint. Chefen får en begäran i Teams och Outlook. Efter ett godkännande kan IT ta ärendet, ange leveransuppgifter och avsluta beställningen när utrustningen har lämnats ut.
 
-![Beställningsformulär med Svenskt tangentbord valt](../bilder/medarbetarservice/bestallningsformular.png)
+![Produktkatalog med kategorifilter för IT-utrustning](../bilder/medarbetarservice/produktkatalog.png)
 
-*Medarbetaren väljer Svenskt tangentbord och granskar produktbild, artikelnummer, antal och mottagare inför inskick.*
+*Kategorifiltren hjälper medarbetaren att hitta till exempel telefoner, headset eller dockor i produktkatalogen.*
+
+![Beställningsformulär med ett USB-headset valt](../bilder/medarbetarservice/bestallningsformular.png)
+
+*Beställningsformuläret visar vald produkt, artikelnummer och mottagare. Medarbetaren anger antal och kan lägga till önskat leveransdatum och kommentar.*
 
 ![Godkännandekort i Teams för beställning nummer 1](../bilder/medarbetarservice/teams-godkannande.png)
 
@@ -30,11 +34,25 @@ Medarbetaren väljer en produkt, anger antal och kan lägga till önskat leveran
 
 *När IT sätter status till Beställd får beställaren ett Teams-kort med en länk tillbaka till ärendet.*
 
+## Support och hjälp
+
+Medarbetaren kan felanmäla IT-problem eller problem med lokal och arbetsplats. Här finns också separata ingångar till **Vanliga frågor** och **Guider**.
+
+![Felanmälan för IT med fält för rubrik, system, påverkan och beskrivning](../bilder/medarbetarservice/felanmal-it.png)
+
+*I Felanmäl IT anger medarbetaren vilket system eller vilken utrustning som berörs och beskriver felet.*
+
 ## Beställ åt medarbetare
 
-I förhandsvisningen väljer chefen avdelning och roll. För IT-utvecklare visar formuläret utvecklardator, Visual Studio-prenumeration och åtkomst till IT:s SharePoint-sajt. Inskick av chefsbeställningar är avstängt under förhandsvisningen.
+I **Förbered IT inför start** väljer chefen avdelning och roll. Rollprofilen styr vilka förslag på utrustning och åtkomst som visas. Inskick av chefsbeställningar är avstängt i förhandsvisningen.
 
-![Rollval för IT-utvecklare i chefsingången](../bilder/medarbetarservice/chefsbestallning.png)
+![Val av avdelning och roll för Förbered IT inför start](../bilder/medarbetarservice/chefsbestallning.png)
+
+*Chefen väljer IT som avdelning och IT-support som roll.*
+
+![Formulär med utrustning, sajt- och systemåtkomst samt mottagare för IT-support](../bilder/medarbetarservice/chefsbestallning-rollval.png)
+
+*Chefen markerar utrustning, väljer åtkomstnivå och söker fram mottagaren eller fyller i uppgifter för en medarbetare utan konto.*
 
 ## Översikt
 
@@ -77,4 +95,4 @@ I kundworkshoppen bestäms vilka beställningstyper som ingår, vilka fält som 
 
 - **Verifierat i utrustningspiloten.** Beställning #1 godkändes i Teams, hanterades i IT:s kö och gav en Teams-avisering vid **Beställd**.
 - **Återstår inför bredare införande.** Hantering av avslag och saknad chef, kontroll av behörigheter och godkännandestatus vid inskick samt nyinstallation i en annan miljö.
-- **Utökad omfattning.** Inskick av chefsbeställningar, stöd för rollbyte, programvarans formulärkoppling och externa felanmälningslänkar återstår.
+- **Utökad omfattning.** Formulären för programvara, behörighet, felanmälan och rollbyte behöver verifieras i sina respektive flöden. Inskick av chefsbeställningar och formuläret för avslut återstår inför bredare användning.
