@@ -2,7 +2,7 @@
 
 Medarbetarportalen är en SharePoint-pilot för interna IT-beställningar och support. Medarbetaren hittar rätt tjänst från en gemensam startsida. IT och inköp kan förvalta sortimentet och ändra vilka tjänster som visas direkt i SharePoint.
 
-![Medarbetarportalens startsida med beställningar, support och chefsingång](../bilder/medarbetarservice/startsida.png)
+![Medarbetarportalens startsida med beställningar, support och chefsingång](../bilder/medarbetarservice/medarbetarportalen-startsida-bla.png)
 
 *Startsidan samlar beställningar, support och en separat ingång för chefer.*
 
